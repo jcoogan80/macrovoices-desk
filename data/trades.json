@@ -712,11 +712,6 @@
         "label": "Entry"
       },
       {
-        "date": "2026-07-13",
-        "price": 27.72,
-        "label": "Daily close"
-      },
-      {
         "date": "2026-07-14",
         "price": 27.63,
         "label": "Daily close"
@@ -1210,11 +1205,16 @@
         "date": "2026-12-01",
         "price": 26.7,
         "label": "Daily close"
+      },
+      {
+        "date": "2026-12-02",
+        "price": 26.63,
+        "label": "Daily close"
       }
     ],
     "entryPrice": 26.84,
-    "latestPrice": 26.7,
-    "changePct": -0.52
+    "latestPrice": 26.63,
+    "changePct": -0.78
   },
   {
     "episode": 538,
@@ -1239,16 +1239,6 @@
         "date": "2026-06-25",
         "price": 6.48,
         "label": "Entry"
-      },
-      {
-        "date": "2026-07-13",
-        "price": 6.03,
-        "label": "Daily close"
-      },
-      {
-        "date": "2026-07-14",
-        "price": 6.06,
-        "label": "Daily close"
       },
       {
         "date": "2026-07-15",
@@ -1739,11 +1729,21 @@
         "date": "2026-12-01",
         "price": 5.28,
         "label": "Daily close"
+      },
+      {
+        "date": "2026-12-02",
+        "price": 5.25,
+        "label": "Daily close"
+      },
+      {
+        "date": "2026-12-03",
+        "price": 5.34,
+        "label": "Daily close"
       }
     ],
     "entryPrice": 6.48,
-    "latestPrice": 5.28,
-    "changePct": -18.52
+    "latestPrice": 5.34,
+    "changePct": -17.59
   },
   {
     "episode": 539,
@@ -3610,11 +3610,21 @@
         "date": "2026-12-01",
         "price": 34.19,
         "label": "Daily close"
+      },
+      {
+        "date": "2026-12-02",
+        "price": 33.72,
+        "label": "Daily close"
+      },
+      {
+        "date": "2026-12-03",
+        "price": 29.67,
+        "label": "Daily close"
       }
     ],
     "entryPrice": 39.0,
-    "latestPrice": 34.19,
-    "changePct": -12.33
+    "latestPrice": 29.67,
+    "changePct": -23.92
   },
   {
     "episode": 549,
@@ -3925,11 +3935,21 @@
         "date": "2026-12-01",
         "price": 156.67,
         "label": "Daily close"
+      },
+      {
+        "date": "2026-12-02",
+        "price": 151.72,
+        "label": "Daily close"
+      },
+      {
+        "date": "2026-12-03",
+        "price": 150.57,
+        "label": "Daily close"
       }
     ],
     "entryPrice": 224.31,
-    "latestPrice": 156.67,
-    "changePct": -30.15
+    "latestPrice": 150.57,
+    "changePct": -32.87
   },
   {
     "episode": 550,
@@ -4221,11 +4241,21 @@
         "date": "2026-12-01",
         "price": 79.88,
         "label": "Daily close"
+      },
+      {
+        "date": "2026-12-02",
+        "price": 79.8,
+        "label": "Daily close"
+      },
+      {
+        "date": "2026-12-03",
+        "price": 79.87,
+        "label": "Daily close"
       }
     ],
     "entryPrice": 81.27,
-    "latestPrice": 79.88,
-    "changePct": -1.71
+    "latestPrice": 79.87,
+    "changePct": -1.72
   },
   {
     "episode": 551,
@@ -4492,11 +4522,21 @@
         "date": "2026-12-01",
         "price": 143.55,
         "label": "Daily close"
+      },
+      {
+        "date": "2026-12-02",
+        "price": 145.46,
+        "label": "Daily close"
+      },
+      {
+        "date": "2026-12-03",
+        "price": 140.18,
+        "label": "Daily close"
       }
     ],
     "entryPrice": 148.3,
-    "latestPrice": 143.55,
-    "changePct": -3.2
+    "latestPrice": 140.18,
+    "changePct": -5.48
   },
   {
     "episode": 552,
@@ -4732,11 +4772,21 @@
         "date": "2026-12-01",
         "price": 739.05,
         "label": "Daily close"
+      },
+      {
+        "date": "2026-12-02",
+        "price": 738.86,
+        "label": "Daily close"
+      },
+      {
+        "date": "2026-12-03",
+        "price": 739.18,
+        "label": "Daily close"
       }
     ],
     "entryPrice": 763.99,
-    "latestPrice": 739.05,
-    "changePct": 3.26
+    "latestPrice": 739.18,
+    "changePct": 3.25
   },
   {
     "episode": 553,
@@ -5062,11 +5112,21 @@
         "date": "2026-12-01",
         "price": 91.72,
         "label": "Daily close"
+      },
+      {
+        "date": "2026-12-02",
+        "price": 88.3,
+        "label": "Daily close"
+      },
+      {
+        "date": "2026-12-03",
+        "price": 90.96,
+        "label": "Daily close"
       }
     ],
     "entryPrice": 122.0,
-    "latestPrice": 91.72,
-    "changePct": -24.82
+    "latestPrice": 90.96,
+    "changePct": -25.44
   },
   {
     "episode": 555,
@@ -5226,11 +5286,16 @@
         "date": "2026-12-01",
         "price": 324.11,
         "label": "Daily close"
+      },
+      {
+        "date": "2026-12-02",
+        "price": 325.1,
+        "label": "Daily close"
       }
     ],
     "entryPrice": 334.58,
-    "latestPrice": 324.11,
-    "changePct": -3.13
+    "latestPrice": 325.1,
+    "changePct": -2.83
   },
   {
     "episode": 556,
@@ -5372,11 +5437,21 @@
         "date": "2026-12-01",
         "price": 182.54,
         "label": "Daily close"
+      },
+      {
+        "date": "2026-12-02",
+        "price": 182.88,
+        "label": "Daily close"
+      },
+      {
+        "date": "2026-12-03",
+        "price": 179.46,
+        "label": "Daily close"
       }
     ],
     "entryPrice": 204.88,
-    "latestPrice": 182.54,
-    "changePct": 10.9
+    "latestPrice": 179.46,
+    "changePct": 12.41
   },
   {
     "episode": 557,
@@ -5493,11 +5568,21 @@
         "date": "2026-12-01",
         "price": 379.86,
         "label": "Daily close"
+      },
+      {
+        "date": "2026-12-02",
+        "price": 378.74,
+        "label": "Daily close"
+      },
+      {
+        "date": "2026-12-03",
+        "price": 375.78,
+        "label": "Daily close"
       }
     ],
     "entryPrice": 392.68,
-    "latestPrice": 379.86,
-    "changePct": -3.26
+    "latestPrice": 375.78,
+    "changePct": -4.3
   },
   {
     "episode": 558,
@@ -5589,11 +5674,16 @@
         "date": "2026-12-01",
         "price": 18.08,
         "label": "Daily close"
+      },
+      {
+        "date": "2026-12-02",
+        "price": 18.29,
+        "label": "Daily close"
       }
     ],
     "entryPrice": 17.85,
-    "latestPrice": 18.08,
-    "changePct": 1.29
+    "latestPrice": 18.29,
+    "changePct": 2.46
   },
   {
     "episode": 559,
@@ -5660,10 +5750,15 @@
         "date": "2026-12-01",
         "price": 33.15,
         "label": "Daily close"
+      },
+      {
+        "date": "2026-12-02",
+        "price": 33.65,
+        "label": "Daily close"
       }
     ],
     "entryPrice": 33.76,
-    "latestPrice": 33.15,
-    "changePct": -1.81
+    "latestPrice": 33.65,
+    "changePct": -0.33
   }
 ]
