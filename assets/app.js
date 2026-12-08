@@ -36,15 +36,18 @@ function renderBody(md) {
 // ---------- data ----------
 let EPISODES = [];
 let TRADES = [];
+let HWGH = [];   // How We Got Here with NLW (weekly history podcast), newest last
 
 async function loadData() {
   if (EPISODES.length && TRADES.length) return;
-  const [epRes, trRes] = await Promise.all([
+  const [epRes, trRes, hwRes] = await Promise.all([
     fetch('data/episodes.json'),
-    fetch('data/trades.json')
+    fetch('data/trades.json'),
+    fetch('data/hwgh.json').catch(() => null)
   ]);
   EPISODES = await epRes.json();
   TRADES = await trRes.json();
+  HWGH = hwRes && hwRes.ok ? await hwRes.json() : [];
 }
 
 // ---------- helpers ----------
@@ -395,6 +398,52 @@ function bindTradeStatClicks() {
   });
 }
 
+// ---------- How We Got Here (NLW) ----------
+function viewHwghList() {
+  const rows = [...HWGH].sort((a, b) => b.episode - a.episode).map(ep => `
+      <a class="ep-row" href="#/hwgh/${ep.episode}">
+        <span class="ep-num">${ep.episode}</span>
+        <span class="ep-info">
+          <span class="ep-guest">${ep.title}</span>
+          <span class="ep-role">${ep.bottomLine.split('. ')[0]}.</span>
+        </span>
+        <span class="ep-date">${fmtDate(ep.date)}</span>
+        <span class="ep-trade-chip">Summary →</span>
+      </a>`).join('');
+  return `
+    <div class="page-head">
+      <span class="page-eyebrow">How We Got Here with NLW</span>
+      <h1 class="page-title">The history behind the headlines</h1>
+      <p class="page-desc">Nathaniel Whittemore's weekly podcast tracing today's biggest stories back through their history. A new episode posts each Sunday; summaries are added here and in the weekly MacroVoices email.</p>
+    </div>
+    <div class="ep-list">${rows || '<p>No episodes yet.</p>'}</div>
+  `;
+}
+
+function viewHwghDetail(num) {
+  const ep = HWGH.find(e => e.episode === num);
+  if (!ep) return `<p>Episode not found.</p>`;
+  return `
+    <a class="back-link" href="#/hwgh">← All How We Got Here episodes</a>
+    <div class="ep-detail-head">
+      <span class="ep-detail-num">EP ${ep.episode}</span>
+      <h1 class="ep-detail-title">${ep.title}</h1>
+    </div>
+    <div class="ep-detail-meta">How We Got Here with Nathaniel Whittemore<span class="sep">·</span>${fmtDate(ep.date)}</div>
+    <div class="card downloads-card">
+      <span class="card-label">Watch &amp; read</span>
+      <ul class="downloads-list">
+        <li><a href="${ep.watchUrl}" target="_blank" rel="noopener"><span class="dl-kind dl-audio">Episode</span>Watch or listen on Spotify <span class="dl-ext">Link ↗</span></a></li>
+        <li><a href="${ep.essayUrl}" target="_blank" rel="noopener"><span class="dl-kind">Essay</span>Full essay, charts &amp; sources on howwegothere.com <span class="dl-ext">Link ↗</span></a></li>
+      </ul>
+    </div>
+    <div class="card">
+      <span class="card-label">Summary</span>
+      ${renderBody('**Bottom line:** ' + ep.bottomLine + '\n\n' + ep.body)}
+    </div>
+  `;
+}
+
 // ---------- router ----------
 async function render() {
   await loadData();
@@ -408,6 +457,12 @@ async function render() {
   if ((match = hash.match(/^#\/episode\/(\d+)/))) {
     app.innerHTML = viewEpisodeDetail(parseInt(match[1], 10));
     navLinks.forEach(l => l.classList.remove('active'));
+  } else if ((match = hash.match(/^#\/hwgh\/(\d+)/))) {
+    app.innerHTML = viewHwghDetail(parseInt(match[1], 10));
+    navLinks.forEach(l => l.classList.toggle('active', l.dataset.route === 'hwgh'));
+  } else if (hash.startsWith('#/hwgh')) {
+    app.innerHTML = viewHwghList();
+    navLinks.forEach(l => l.classList.toggle('active', l.dataset.route === 'hwgh'));
   } else if (hash.startsWith('#/trades')) {
     app.innerHTML = viewTrades();
     navLinks.forEach(l => l.classList.toggle('active', l.dataset.route === 'trades'));
