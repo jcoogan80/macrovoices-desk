@@ -59,6 +59,11 @@ function tradeForEpisode(epNum) {
   return TRADES.find(t => t.episode === epNum);
 }
 
+// Some weeks' picks have more than one leg tracked separately (e.g. EP 561: SMH + XLE).
+function tradesForEpisode(epNum) {
+  return TRADES.filter(t => t.episode === epNum);
+}
+
 // ---------- trade lifecycle (open/closed) & payoff-based P&L ----------
 // payoff(), isTradeClosed(), checkpointOnOrBefore(), daysUntil() come from assets/payoff.js.
 function todayISODate() {
@@ -122,10 +127,9 @@ function renderTape() {
 // ---------- views ----------
 function viewEpisodeList() {
   const rows = EPISODES.map(ep => {
-    const trade = tradeForEpisode(ep.episode);
-    const m = trade ? tradeMetrics(trade) : null;
-    const chip = trade
-      ? `<span class="ep-trade-chip"><span class="tk">${trade.ticker}</span> <span class="${pctClass(m.pct)}" style="color:inherit">${pctStr(m.pct)}</span></span>`
+    const epTrades = tradesForEpisode(ep.episode);
+    const chip = epTrades.length
+      ? epTrades.map(trade => { const m = tradeMetrics(trade); return `<span class="ep-trade-chip"><span class="tk">${trade.ticker}</span> <span class="${pctClass(m.pct)}" style="color:inherit">${pctStr(m.pct)}</span></span>`; }).join(' ')
       : `<span class="ep-trade-chip">no trade logged</span>`;
     return `
       <a class="ep-row" href="#/episode/${ep.episode}">
@@ -167,19 +171,23 @@ function renderDownloads(ep) {
 function viewEpisodeDetail(epNum) {
   const ep = EPISODES.find(e => e.episode === epNum);
   if (!ep) return `<p>Episode not found.</p>`;
-  const trade = tradeForEpisode(epNum);
+  const epTrades = tradesForEpisode(epNum);
 
-  const m = trade ? tradeMetrics(trade) : null;
-  const tradeCardHtml = trade ? `
-    <div class="card trade-card">
-      <span class="card-label">Where's the trade</span>
+  const tickerLine = trade => {
+    const m = tradeMetrics(trade);
+    return `
       <div class="trade-ticker-line">
         <span class="trade-ticker-badge">${trade.ticker}</span>
         ${statusBadge(m.closed)}
         <span class="trade-change ${pctClass(m.pct)}">${pctStr(m.pct)} ${m.pctSuffix}</span>
         ${m.closesLabel ? `<span class="trade-closes-label">${m.closesLabel}</span>` : ''}
         <a href="#/trades" style="margin-left:auto; font-family: var(--mono); font-size: 12.5px; color: var(--ink-dim);">View on trade tracker →</a>
-      </div>
+      </div>`;
+  };
+  const tradeCardHtml = epTrades.length ? `
+    <div class="card trade-card">
+      <span class="card-label">Where's the trade</span>
+      ${epTrades.map(tickerLine).join('')}
       ${renderBody(ep.tradeBody)}
     </div>
   ` : `
@@ -216,15 +224,17 @@ function viewEpisodeDetail(epNum) {
 }
 
 let chartInstance = null;
+// Selection key is episode + ticker: the same ticker can recur across episodes (XLE: EP 540 and 561).
 let selectedTicker = null;
+const tradeKey = t => `${t.episode}-${t.ticker}`;
 
 function viewTrades() {
-  selectedTicker = selectedTicker || TRADES[0].ticker;
+  selectedTicker = selectedTicker || tradeKey(TRADES[0]);
 
   const stats = TRADES.map(t => {
     const m = tradeMetrics(t);
     return `
-    <div class="mini-stat ${t.ticker === selectedTicker ? 'selected' : ''}" data-ticker="${t.ticker}" tabindex="0" role="button">
+    <div class="mini-stat ${tradeKey(t) === selectedTicker ? 'selected' : ''}" data-ticker="${tradeKey(t)}" tabindex="0" role="button">
       <span class="tk">${t.ticker}</span>
       <span class="chg ${pctClass(m.pct)}">${pctStr(m.pct)}</span>
       <span class="ep">EP ${t.episode}</span>
@@ -292,7 +302,7 @@ function viewTrades() {
 }
 
 function drawChart() {
-  const t = TRADES.find(x => x.ticker === selectedTicker);
+  const t = TRADES.find(x => tradeKey(x) === selectedTicker);
   if (!t) return;
   const m = tradeMetrics(t);
 

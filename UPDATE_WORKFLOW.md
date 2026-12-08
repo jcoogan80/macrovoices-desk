@@ -23,6 +23,7 @@ If a dated "Trade of the Week" chart book (Big Picture Trading branded, dated Th
 - `new_episodes.json` — array of new episode objects, matching the exact shape of existing entries in `data/episodes.json` (episode, guest, guestRole, hosts, recorded, interviewTitle, interviewBody, marketDeskTitle, marketDeskBody, tradeTitle, tradeBody)
 - `new_trades.json` — array of new trade objects for any episode with an actual "Where's the Trade" pick, matching the shape in `data/trades.json` (episode, ticker, name, dateRec, structure, thesis, notes, direction ["long" or "short"], checkpoints [{date, price, label}], entryPrice, latestPrice, changePct)
   - New trades get **one checkpoint only** (the Entry) with `changePct: 0.0` as a placeholder — the automated daily price pipeline (see below) fills in real data on its next scheduled run, no manual backfill needed.
+  - A pick with more than one position (e.g. EP 561's SMH + XLE barbell, each with its own put) gets one trades.json entry per position, all with the same `episode` number. The site shows every trade for an episode, and the tracker keys trades by episode + ticker, so a ticker can repeat across episodes.
   - Episodes with no trade (guest-only weeks, holiday breaks, etc.) get no trades.json entry — confirm this from the source doc's own explicit "no trade" note rather than assuming a parsing gap.
 
 **5. Hand off to Claude Code for the actual merge + push**, since it has real git/filesystem access this chat environment doesn't. Prompt template:

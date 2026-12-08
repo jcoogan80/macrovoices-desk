@@ -5920,5 +5920,75 @@
     "entryPrice": 100.66,
     "latestPrice": 100.66,
     "changePct": 0.0
+  },
+  {
+    "episode": 561,
+    "ticker": "SMH",
+    "name": "VanEck Semiconductor ETF",
+    "dateRec": "2026-12-03",
+    "structure": "Protective put (semis side of the SMH/XLE barbell): long SMH ~$458 + long Jan 15 '27 $430 put (~$17.60)",
+    "direction": "long",
+    "thesis": "Building on Charlie McElligott's semis/energy barbell (compute + energy as the two constraints of the US-China AI race), with a short-term put floor under each side because both legs can fall together if the market turns lower.",
+    "notes": "Max downside ~10% of the allocation including the put premium ($458 - $430 + $17.60 = $45.60); upside uncapped. Entry uses Patrick's quoted ~$458 reference (SMH closed $469.17 on 2026-12-03). Paired with the XLE leg of the same episode.",
+    "expirationDate": "2027-01-15",
+    "netCostBasis": 475.6,
+    "legs": [
+      {
+        "type": "stock",
+        "side": "long",
+        "entryPrice": 458.0
+      },
+      {
+        "type": "put",
+        "side": "long",
+        "strike": 430,
+        "premium": 17.6
+      }
+    ],
+    "checkpoints": [
+      {
+        "date": "2026-12-03",
+        "price": 458.0,
+        "label": "Entry"
+      }
+    ],
+    "entryPrice": 458.0,
+    "latestPrice": 458.0,
+    "changePct": 0.0
+  },
+  {
+    "episode": 561,
+    "ticker": "XLE",
+    "name": "Energy Select Sector SPDR Fund",
+    "dateRec": "2026-12-03",
+    "structure": "Protective put (energy side of the SMH/XLE barbell): long XLE ~$63.75 + long Jan 15 '27 $60 put (~$0.75)",
+    "direction": "long",
+    "thesis": "Building on Charlie McElligott's semis/energy barbell (compute + energy as the two constraints of the US-China AI race), with a short-term put floor under each side because both legs can fall together if the market turns lower.",
+    "notes": "Max downside ~7% of the allocation including the put premium ($63.75 - $60 + $0.75 = $4.50); upside uncapped. Entry uses Patrick's quoted ~$63.75 reference (XLE closed $62.83 on 2026-12-03). Paired with the SMH leg of the same episode.",
+    "expirationDate": "2027-01-15",
+    "netCostBasis": 64.5,
+    "legs": [
+      {
+        "type": "stock",
+        "side": "long",
+        "entryPrice": 63.75
+      },
+      {
+        "type": "put",
+        "side": "long",
+        "strike": 60,
+        "premium": 0.75
+      }
+    ],
+    "checkpoints": [
+      {
+        "date": "2026-12-03",
+        "price": 63.75,
+        "label": "Entry"
+      }
+    ],
+    "entryPrice": 63.75,
+    "latestPrice": 63.75,
+    "changePct": 0.0
   }
 ]
