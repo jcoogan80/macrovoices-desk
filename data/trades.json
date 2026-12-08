@@ -5885,5 +5885,40 @@
     "entryPrice": 33.76,
     "latestPrice": 33.09,
     "changePct": -1.98
+  },
+  {
+    "episode": 560,
+    "ticker": "FXE",
+    "name": "CME euro FX futures (Mar '27), tracked via Invesco CurrencyShares Euro Trust",
+    "dateRec": "2026-11-23",
+    "structure": "Call-hedged short: short March 2027 CME euro FX futures + long call for ~57 pips (euro ~$1.10); max loss ~140 pips at the option's expiration",
+    "direction": "short",
+    "thesis": "Building on Daniel Lacalle's view that Europe adjusts through a weaker euro rather than a breakup: stay short the euro, with a call to cap the damage from a countertrend rally.",
+    "notes": "PROXY: the trade is on CME euro FX futures and options, which Alpha Vantage doesn't carry, so the site tracks FXE (close $100.66 on 2026-11-23). Patrick didn't state the call strike; a 140-pip max loss with a 57-pip premium implies a strike ~83 pips above the ~1.10 reference (~1.108). Scaled by the FXE/euro ratio (91.51): short FXE at $100.66, long $101.42 call for ~$0.52, max loss ~$1.28. The option expiry wasn't stated either ('protection through the start of the year'); the site assumes the January 2027 euro FX option (Jan 8). Risk: a 200-300 pip relief rally.",
+    "expirationDate": "2027-01-08",
+    "netCostBasis": 1.28,
+    "legs": [
+      {
+        "type": "stock",
+        "side": "short",
+        "entryPrice": 100.66
+      },
+      {
+        "type": "call",
+        "side": "long",
+        "strike": 101.42,
+        "premium": 0.52
+      }
+    ],
+    "checkpoints": [
+      {
+        "date": "2026-11-23",
+        "price": 100.66,
+        "label": "Entry"
+      }
+    ],
+    "entryPrice": 100.66,
+    "latestPrice": 100.66,
+    "changePct": 0.0
   }
 ]
