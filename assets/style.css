@@ -367,3 +367,8 @@ a:focus-visible, .mini-stat:focus-visible {
 .dl-kind { font-family: var(--mono); font-size: 11px; text-transform: uppercase; letter-spacing: 1px; padding: 2px 8px; border-radius: 4px; background: rgba(255,255,255,.06); color: var(--ink-dim); min-width: 84px; text-align: center; }
 .dl-kind.dl-deck { background: var(--amber); color: #111; }
 .dl-ext { margin-left: auto; font-family: var(--mono); font-size: 11.5px; color: var(--ink-faint); }
+
+/* All-In: market calls list */
+.calls-list { margin: 0; padding-left: 20px; color: #cfd6df; font-size: 15px; }
+.calls-list li { margin: 0 0 8px; }
+.calls-list li:last-child { margin-bottom: 0; }

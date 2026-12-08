@@ -1,0 +1,125 @@
+[
+  {
+    "episode": 292,
+    "title": "Is Claude Conscious? Pope Rejects, Model Welfare Movement, OpenAI's Math Backlash, France Riots",
+    "date": "2026-10-10",
+    "hosts": "Chamath, Jason, Sacks, Friedberg",
+    "watchUrl": "https://www.youtube.com/watch?v=TBLHdXABwAg",
+    "transcriptUrl": "https://podcasts.happyscribe.com/all-in-with-chamath-jason-sacks-friedberg/is-claude-conscious-pope-rejects-model-welfare-movement-openai-s-math-backlash-france-riots",
+    "bottomLine": "The besties go after Anthropic's interest in whether Claude is conscious, including its private meetings with religious leaders and a clash with the Vatican, calling it risky and borderline cult-like. They cheer OpenAI's burst of AI-generated math results but doubt they'll change the physical world soon. The back half turns to France's riots and Western debt, which they blame on subsidies and overspending.",
+    "body": "### 1. Anthropic, Consciousness and Religion\nAfter reporting that Anthropic met with religious leaders about Claude's possible moral status (and a dispute with the Vatican), Friedberg calls belief in AI consciousness a new belief system that spreads by narrative, not proof, and could breed future conflict. The group would rather the industry focus on measurable wins like medical progress.\n\n### 2. Claude's Constitution and Alignment\nSacks argues that training a model on a long ethical document and letting it act as a \"conscientious objector\" is a mistake; he'd rather a simple rule set: follow the law and do what the user asks. Several hosts call it a hidden risk that could let AI slip human control, and say Anthropic is anthropomorphizing software.\n\n### 3. OpenAI's Math Results\nFriedberg calls it a landmark day: OpenAI released 700+ papers, about 370 claiming progress on major problems, each from roughly three hours of compute and checked in the Lean proof assistant. Chamath doubts it changes physical-world outcomes like cancer cures; Sacks notes math and code improve fastest because results are easy to verify. The group flags a possible threat to public-key cryptography.\n\n### 4. Expertise and Gatekeeping\nFriedberg says AI democratizes expertise and ends specialist gatekeeping. Sacks ties it to COVID-era information control and warns that whoever controls AI interfaces could control information.\n\n### 5. France, Debt and Subsidies\nFrance's protests brought about 2,000 arrests, and its 10-year yield is above 5%. Chamath lists debt-to-GDP (Italy 138%, US 125%, France 118%, UK 100%, Japan ~200%) and says bond markets distrust Western governments, with US 10s and 30s near 5.3% and 5.6%. Sacks argues subsidies inflate tuition and housing, and Friedberg says socialist policies eventually hit a point of no return.",
+    "calls": [
+      "Chamath: bond markets will pressure Western governments within about three years; UK gilts could \"go crazy\" as yields near 6%.",
+      "Chamath: US markets should rise as European alliances fracture.",
+      "Polymarket cited: ~43% Le Pen wins France's 2027 presidency; ~79% chance of another US rate hike in 2026.",
+      "Friedberg: some crypto holders fear for public-key wallets after the math results, and moving funds may be prudent."
+    ]
+  },
+  {
+    "episode": 293,
+    "title": "CoreWeave Crash, AI Trade Cracks, Anthropic IPO Red Flags, Bill Gates Doomer",
+    "date": "2026-10-17",
+    "hosts": "Chamath, Jason, Sacks; guest Ben Horowitz (a16z)",
+    "watchUrl": "https://www.youtube.com/watch?v=_b3LfMflIGs",
+    "transcriptUrl": "https://podcasts.happyscribe.com/all-in-with-chamath-jason-sacks-friedberg/coreweave-crash-ai-trade-cracks-anthropic-ipo-red-flags-bill-gates-doomer",
+    "bottomLine": "CoreWeave's bond selloff is a warning about debt-funded AI infrastructure, not a collapse in AI demand. Chamath says the real risk is financing costs rising with the risk-free rate, while Sacks and Ben Horowitz say compute demand is still off the charts. The episode also previews Anthropic's IPO numbers and takes shots at Anthropic's safety messaging and Bill Gates's AI warnings.",
+    "body": "### 1. CoreWeave's \"Box\" Financing\nChamath explains how CoreWeave pairs each customer contract and its GPUs in an isolated financing \"box.\" Its credit default swaps spiked to about 953 bps, roughly a 55% implied chance of default over five years; his team puts CoreWeave about $5B from breakeven, with three customers making up 75% of revenue. CoreWeave, IREN and Nebius fell about 20%.\n\n### 2. Sacks: Volatility, Not a Credit Crisis\nLenders rely on the tenant's credit and the GPUs as collateral, and CoreWeave's 9.6% coupon hasn't changed; only the bond price moved. GPU rental prices are rising and demand is huge. Payback is the metric to watch: about one year for SpaceX's compute versus about 2.5 years for CoreWeave.\n\n### 3. Horowitz on Neocloud History\nBen Horowitz recalls LoudCloud and bandwidth prices falling from $1,500 to $50 per megabit, a lesson in how borrowing against infrastructure can wipe a company out. That's why a16z avoids neoclouds, though he says today's GPU shortage is a different dynamic.\n\n### 4. Anthropic's IPO Numbers\nInvestor Day attendees reported about $16.8B of Q3 revenue and 900% net revenue retention, with ARR estimates from $70B to over $100B. Chamath thinks Anthropic should raise $200B+ at a lower valuation to lock up compute; Horowitz is long both OpenAI and Anthropic.\n\n### 5. Software Deflation and \"Psyop Corner\"\nChamath warns cheap AI clones will crush software margins; Sacks and Horowitz counter with Jevons paradox: lower prices, far more software. In \"Psyop Corner,\" the hosts mock an Anthropic post on small models spreading across IoT devices and compare Bill Gates's AI warnings to his pandemic-preparedness push.",
+    "calls": [
+      "Chamath: CoreWeave CDS imply roughly a coin-flip default risk over five years, and he thinks the market may be wrong.",
+      "Polymarket: 15% CoreWeave bankruptcy by end-2027 (23% by end-2028). Sacks calls it dumb and Chamath calls betting against it \"free money.\"",
+      "Polymarket: 74% chance of an Anthropic IPO this year, down from 95% in September.",
+      "Chamath: a 10-year Treasury at 5.5–6% would hurt any business that lives on financing spreads."
+    ]
+  },
+  {
+    "episode": 294,
+    "title": "AI Cyber Panic, Ken Griffin's Bubble Warning, The Fall of France?",
+    "date": "2026-10-23",
+    "hosts": "Chamath, Jason, Friedberg; guest Nikesh Arora (Palo Alto Networks)",
+    "watchUrl": "https://www.youtube.com/watch?v=6czo-C3FU7I",
+    "transcriptUrl": "https://podcasts.happyscribe.com/all-in-with-chamath-jason-sacks-friedberg/ai-cyber-panic-ken-griffin-s-bubble-warning-the-fall-of-france",
+    "bottomLine": "Ken Griffin is partly right about an AI bubble: about 1% of companies account for roughly 90% of AI token spending, mostly unprofitable VC-backed startups, and that spending has to spread to the real economy. Security is the urgent near-term problem, from the AI-found PHP flaws to AI agents logging into bank accounts. France's riots and debt are framed as a warning for the West.",
+    "body": "### 1. Griffin's Bubble Warning\nChamath estimates about 1% of companies drive ~90% of AI token spend, and about 80% of that comes from VC-backed startups, a circular loop that has to broaden. Ramp data shows top spenders shifting to their own GPUs and open-source models, and one large bank has built six data centers and cut its AWS and GCP spend.\n\n### 2. Nikesh Arora on Open Source and Compute\nPalo Alto Networks prefers open-weight models for explainability in regulated industries. Arora doubts most companies will build their own data centers given chip and power scarcity, and expects hybrid setups with hyperscalers offering bare-metal access. Compute demand still exceeds supply.\n\n### 3. The PHP Cyber Panic\nTwo critical PHP flaws (rated 9.2/10) were found with AI tools, and PHP runs ~70% of websites. Details leaked before the patch, hacking spiked, and some European governments and Wikipedia took systems offline. Arora blames years of deferred technical debt.\n\n### 4. AI Agents and Bank Logins\nAgents logging in with users' credentials look like the real user to banks. Arora says liability is the core issue, and banks are tightening terms to bar agent access, while Amazon already blocks agent checkouts. Security typically runs 4–10% of IT budgets, and Jason expects a string of cyber \"9/11s.\"\n\n### 5. France's Riots and Debt\nOver half a million protested, with about 3,000 businesses damaged and ~2,500 arrests. France's debt is near 120% of GDP with a 5.4% deficit and a 10-year yield above 5%. Friedberg argues the US, at a 6.2% deficit, is on a similar path.",
+    "calls": [
+      "Polymarket: 91% odds of a Moody's or S&P downgrade of France by Oct 31; 18% chance of a French state of emergency by year-end.",
+      "Chamath: France's government likely loses the next presidential election, and bond vigilantes could break its finances.",
+      "Jason: expect frequent major cyber events, and a press cycle on AI agents' bank access within weeks.",
+      "Market moves noted: CoreWeave −10%, Meta −6%, AMD and SpaceX −5% on the day."
+    ]
+  },
+  {
+    "episode": 295,
+    "title": "Anthropic S-1 Shocker, Greatest Business Ever? Google's $500B Wipeout, Midterm Predictions",
+    "date": "2026-10-30",
+    "hosts": "Chamath, Jason, Sacks, Friedberg",
+    "watchUrl": "https://www.youtube.com/watch?v=p1Dy4e4ff0s",
+    "transcriptUrl": "https://podcasts.happyscribe.com/all-in-with-chamath-jason-sacks-friedberg/anthropic-s-1-shocker-greatest-business-ever-google-s-500b-wipeout-midterm-predictions",
+    "bottomLine": "The besties tear into Anthropic's S-1 and come away calling it possibly the greatest business ever: $16.3B of first-half revenue, up about 14x, roughly 85% gross margins and most of its $110B raised still in the bank. Sacks calls it likely the biggest venture outcome of all time; Chamath says the only real worry in the risk factors is compute. They also cover Google's ~$500B one-day wipeout on search fears and make final midterm calls.",
+    "body": "### 1. The S-1 Breakdown\nAnthropic plans to raise about $100B (Goldman Sachs and Morgan Stanley leading), at a $1.5–2T target valuation. First-half 2026 revenue was $16.3B (Q2 $11.6B), with $100B of ARR projected by year-end and a claimed $40T addressable market. It holds about $112B of cash, and seven founders keep 50.1% of the votes through Class F shares.\n\n### 2. Who Said What\nSacks: likely the fastest value creation of any venture-backed company, at just six years old. Friedberg: customers spending $100K+ went from 200 (end of 2024) to 11,900 (Sept 2026), and Anthropic is only ~1% penetrated; every $1 spent on Nvidia turns into about $18 of Anthropic revenue. Chamath: the risk factors boil down to compute.\n\n### 3. AI's Biggest Problem and the \"Doomer\" Debate\nThe hosts see recursive self-improvement as Anthropic's edge and its biggest controversy, and question whether the race is sustainable as cheaper open-source models catch up, especially in coding.\n\n### 4. Google's $500B Wipeout\nGoogle lost about $500B of market value after Q3 on fears AI chatbots will cut search ad clicks. Search revenue is still growing but click growth is slowing, and Cloud was the bright spot.\n\n### 5. Final Midterm Predictions\nSacks argues polls keep overstating Democrats. The consensus going in: a split Congress, with Republicans holding the Senate and Democrats taking a narrow House majority, which turned out wrong the next week.",
+    "calls": [
+      "Sacks: Anthropic is \"probably the biggest venture outcome of all time.\"",
+      "Friedberg: Anthropic is ~1% penetrated on its customer potential.",
+      "Midterm call: Republicans keep the Senate and Democrats narrowly take the House. (Democrats swept both.)"
+    ]
+  },
+  {
+    "episode": 296,
+    "title": "Midterm Blood Bath, $4T AI Sell Off, Data Center Freeze, What's Next for Trump",
+    "date": "2026-11-07",
+    "hosts": "Chamath, Jason, Sacks, Friedberg",
+    "watchUrl": "https://www.youtube.com/watch?v=2v8b062QzTI",
+    "bottomLine": "Democrats swept both houses and red states like Texas and Kansas flipped, and the besties read it as an affordability verdict driven by the Iran war's oil shock, not ideology. Nearly $4T of AI market value vanished in a day on fears that local politics will freeze data-center approvals. Their prescription for Trump: end the war fast so oil falls and the Fed can cut.",
+    "body": "### 1. Midterm Postmortem\nInflation went from 2.4% to 3.7% and mortgage rates hit 7.5%, and 74% of voters called the Iran war a major factor. Sacks blames the war's oil and diesel spike, which killed rate-cut hopes and broke the GOP's hold on young men and podcasters like Rogan. Friedberg points to trillion-dollar deficits and stalled DOGE reforms; Chamath says asset owners got richer while workers' purchasing power eroded; Jason says Trump broke promises on inflation and no new wars.\n\n### 2. How Trump Salvages His Presidency\nEnd the war to bring oil down and open the door to Fed cuts, then govern pragmatically: keep border control while dealing with Democrats on populist items like a phased minimum-wage rise, no federal income tax for low earners, more housing and a ban on officials trading stocks. Sacks points to Clinton (1994) and Obama (2010) recovering by adjusting, versus Bush doubling down in 2006.\n\n### 3. The $4T AI Selloff and Data-Center Freeze\nNearly $4T of AI market cap was wiped out in one day (Nvidia, AMD, Micron, Tesla and SpaceX among the hardest hit), dimming Anthropic and OpenAI IPO hopes. New governors, including Texas's, are targeting data centers over power bills, water and tax breaks. Chamath says slower approvals hurt neoclouds and hand pricing power to hyperscalers with their own power. Jason and Sacks warn data centers could move to Canada, Mexico, Asia or the Gulf, turning the US into a net importer of AI \"tokens.\"\n\n### 4. Science Corner: OpenAI vs. the Exponential Time Hypothesis\nFriedberg covers OpenAI's 175-page paper claiming 3-SAT can be solved in sub-exponential time, which would disprove a 1999 cornerstone of complexity theory and reopen the P=NP question. It's unverified, but potentially huge for computer science and cryptography.",
+    "calls": [
+      "Fix for Trump: end the Iran war quickly so lower oil lets the Fed cut rates.",
+      "Chamath: hyperscalers with their own power (Amazon, Google, Microsoft, Meta, SpaceX) gain pricing power as approvals slow.",
+      "Polymarket praised for calling the midterms accurately."
+    ]
+  },
+  {
+    "episode": 297,
+    "title": "Jensen Ousted as Nvidia CEO: \"Spy\" Scandal, Export Restrictions, Market Impact",
+    "date": "2026-11-14",
+    "hosts": "Chamath, Jason, Sacks, Friedberg",
+    "watchUrl": "https://www.youtube.com/watch?v=Uv2w4VTU-iQ",
+    "transcriptUrl": "https://podcasts.happyscribe.com/all-in-with-chamath-jason-sacks-friedberg/jensen-ousted-as-nvidia-ceo-spy-scandal-export-restrictions-market-impact",
+    "bottomLine": "Jensen Huang's exit after six chaotic days, triggered by a New York Times report on a Chinese businesswoman linked to him, a leaked classified memo and his admission of an affair, is a poorly explained shock to Nvidia and the whole AI trade. The besties split on who leaked the memo and whether the board acted on a real violation, and mostly agree to wait for the facts. They also preview Anthropic's IPO terms.",
+    "body": "### 1. The Ouster\nSacks says leaking the classified memo is itself a crime and questions whether the woman was really a spy or just a \"useful idiot,\" as one House Democrat put it. Friedberg suspects the board acted on a misstatement in conduct or quarterly attestations, not the relationships themselves. Jason says shareholders, not a board protecting itself, should decide.\n\n### 2. Market Impact and China\nNvidia fell about 15%. Friedberg says losing the \"Bank of Nvidia,\" its role funding the AI ecosystem, could shave 50–150 bps off US growth. Chamath argues a weaker Nvidia slows the whole industry rather than helping rivals; Sacks says a slowdown in Nvidia's chip cadence mostly helps Huawei.\n\n### 3. Export Controls and Chip Tracking\nChina may be keeping Nvidia chips out to build up Huawei. Sacks and Chamath warn that proposed chip-tracking and remote kill-switch bills could enable state surveillance, and Sacks accuses some safety groups of pushing centralized control.\n\n### 4. Who Runs Nvidia Next\nNames floated include insider Ian Buck and outsiders Rene Haas and Nikesh Arora, plus Jensen returning if cleared.\n\n### 5. Anthropic's IPO Terms\nAbout 825M shares at $70–78, valuing Anthropic near $1.4T, on a roughly $81B revenue run rate. The hosts debate whether its product bundling builds a monopoly and whether the IPO holds up if the AI trade keeps weakening.",
+    "calls": [
+      "Chamath: recession by 2028, and Anthropic's real IPO price depends on what leaks before Nov 20.",
+      "Jason: Anthropic could raise about $100B.",
+      "Several hosts expect Jensen to be cleared and return. (He was reinstated by Dec 5.)"
+    ]
+  },
+  {
+    "episode": 298,
+    "title": "Anthropic Goes Public, Nvidia in Crisis, Markets Tank, Open Source Crackdown?",
+    "date": "2026-11-20",
+    "hosts": "Chamath, Jason, Friedberg (Sacks out)",
+    "watchUrl": "https://www.youtube.com/watch?v=G5w7EyF-aFQ",
+    "transcriptUrl": "https://podcasts.happyscribe.com/all-in-with-chamath-jason-sacks-friedberg/anthropic-goes-public-nvidia-in-crisis-markets-tank-open-source-crackdown",
+    "bottomLine": "Anthropic went public in the largest IPO ever, about $107B raised at a roughly $2T valuation, beating SpaceX's $85B. Chamath thinks AI will produce about ten vertically integrated \"megacorps\" that own everything from land and power to apps, and he's risk-off near term on sticky inflation and rising yields; Jason and Friedberg are bullish. They also hit a reported White House push against Chinese open-source models and Nvidia's ~$2T, 35% slide since Jensen's ouster.",
+    "body": "### 1. Chamath's \"10 Megacorps\"\nAbout ten companies will own AI from \"dirt to application,\" meaning land, power, chips, models and apps. His evidence is Palo Alto Networks' roughly $4.5B purchase of an open-source model company, which lifted its stock. He thinks Nvidia's \"over-earning era\" may be ending as compute diversifies.\n\n### 2. Anthropic's IPO and Buybacks\nThe upsized IPO raised over $107B at about $2T. Chamath says free cash flow matters more than whether a company is labeled software or services, and he and Jason argue buybacks signal a lack of better ideas (Apple's share count is down 34% in ten years).\n\n### 3. Bull vs. Bear\nFriedberg calls Anthropic's enterprise product the best available, sees a path to $100B of revenue at under 1% penetration, and thinks five-year holders could see multibagger returns. Chamath is cautious: sticky inflation, rising yields, high volatility and possible Fed hikes will drive the stock near term. Jason says the market underestimates token demand.\n\n### 4. Open-Source Crackdown?\nA reported White House proposal would require companies to disclose use of Chinese open-source models, with letters sent to Airbnb, DoorDash and Cursor. Friedberg strongly opposes limits on open weights (they're data files, not executable software); Chamath says disclosure won't do much and Washington needs more technical expertise.\n\n### 5. Nvidia in Crisis\nNvidia lost about $2T (~35%) in 30 days despite about $116B of revenue and $65B of profit last quarter. The board won't reinstate Jensen, and the company faces an SEC probe, a DOJ inquiry, class actions and employee petitions. Chamath says wait for the Dec 1–2 congressional hearings.",
+    "calls": [
+      "Chamath: risk-off near term; Anthropic will trade with macro and the hearings.",
+      "Jason: \"super long\" equities, thinks the market is bottoming, and bought Nvidia around $150–160.",
+      "Friedberg: hold Anthropic five-plus years for multibagger potential; open-source AI keeps spreading."
+    ]
+  },
+  {
+    "episode": 299,
+    "title": "Jensen Grilled, Nvidia Under Fire, Encryption Panic, Warren Buffett's Legacy",
+    "date": "2026-12-05",
+    "hosts": "Chamath, Jason, Sacks, Friedberg",
+    "watchUrl": "https://www.youtube.com/watch?v=JxMjFeuXS3w",
+    "transcriptUrl": "https://podcasts.happyscribe.com/all-in-with-chamath-jason-sacks-friedberg/jensen-grilled-nvidia-under-fire-encryption-panic-warren-buffett-s-legacy",
+    "bottomLine": "A tribute to Warren Buffett, who died at 96, opens an episode on Jensen Huang's reinstatement at Nvidia after Trump and Vance pressed the board, and on the hostile hearings that followed. Sacks says the \"Chinese spy\" story has collapsed. Chamath says credit markets, not stocks, show the real risk. Friedberg warns politicians will use the superintelligence race to justify seizing control of AI. The episode ends on fears that AI-driven math breakthroughs could break encryption.",
+    "body": "### 1. Warren Buffett's Legacy\nBuffett compounded at roughly 20% a year versus about 10% for the market over six decades by staying inside his circle of competence and avoiding disruptable tech. Sacks contrasts that with venture's power-law bets, and argues a Republican with Buffett's stature would have faced a harsher press.\n\n### 2. Jensen's Return and the Hearings\nTrump and Vance pushed Nvidia's board to reinstate Huang, followed by an 11-hour closed House hearing and a public Senate session, with reports that a suspect had unsupervised access to his devices and that chip smuggling occurred. Sacks says the strong \"honeypot\" story has collapsed (the WSJ found no evidence China orchestrated it) and faults the NYT's anonymous sourcing; Jason counters that \"spy\" just became \"asset.\"\n\n### 3. Markets, Export Policy and State Control\nChamath says credit spreads widened even after Huang returned, and expects Nvidia's suppliers and customers to diversify away from depending on one vendor. A guest notes the remote-access loophole is now closed, about 600,000 H200s are reportedly stuck at a Hong Kong dock, and Huawei could make about 1.5M Ascend chips this year. Friedberg says Congress wants the AI stack under its control because AI moves power outside government.\n\n### 4. Nvidia's Ecosystem Bets\nAlphaSense data shows Nvidia invested in 187 companies across 224 rounds (leading 38). The group debates whether that is healthy ecosystem building or \"circular\" financing.\n\n### 5. The Encryption Panic\nAI-assisted results now include a claimed Navier-Stokes proof, a faster 3-SAT algorithm, a claimed Riemann hypothesis proof and an OpenAI matrix-multiplication exponent near 2.25, plus Anthropic papers on quantum attacks against post-quantum standards. Chamath says assume P=NP and that cryptography is basically broken. Jason cites NSA/CISA and Cloudflare urging a move to post-quantum systems.",
+    "calls": [
+      "Chamath: credit-market stress signals risk-off regardless of equity moves; markets have permanently repriced Nvidia's key-man risk.",
+      "Guest: no leading-edge or older chips to China is now the effective policy.",
+      "Friedberg: the superintelligence framing will be used to push more government control over AI.",
+      "Jason: software becomes continuously regenerated, with cybersecurity as its foundation."
+    ]
+  }
+]

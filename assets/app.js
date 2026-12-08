@@ -37,17 +37,20 @@ function renderBody(md) {
 let EPISODES = [];
 let TRADES = [];
 let HWGH = [];   // How We Got Here with NLW (weekly history podcast), newest last
+let ALLIN = [];  // All-In with Chamath, Jason, Sacks & Friedberg (weekly besties episodes)
 
 async function loadData() {
   if (EPISODES.length && TRADES.length) return;
-  const [epRes, trRes, hwRes] = await Promise.all([
+  const [epRes, trRes, hwRes, aiRes] = await Promise.all([
     fetch('data/episodes.json'),
     fetch('data/trades.json'),
-    fetch('data/hwgh.json').catch(() => null)
+    fetch('data/hwgh.json').catch(() => null),
+    fetch('data/allin.json').catch(() => null)
   ]);
   EPISODES = await epRes.json();
   TRADES = await trRes.json();
   HWGH = hwRes && hwRes.ok ? await hwRes.json() : [];
+  ALLIN = aiRes && aiRes.ok ? await aiRes.json() : [];
 }
 
 // ---------- helpers ----------
@@ -447,6 +450,57 @@ function viewHwghDetail(num) {
   `;
 }
 
+// ---------- All-In (Chamath, Jason, Sacks & Friedberg) ----------
+function viewAllinList() {
+  const rows = [...ALLIN].sort((a, b) => b.episode - a.episode).map(ep => `
+      <a class="ep-row" href="#/allin/${ep.episode}">
+        <span class="ep-num">${ep.episode}</span>
+        <span class="ep-info">
+          <span class="ep-guest">${ep.title}</span>
+          <span class="ep-role">${ep.hosts}</span>
+        </span>
+        <span class="ep-date">${fmtDate(ep.date)}</span>
+        <span class="ep-trade-chip">Summary →</span>
+      </a>`).join('');
+  return `
+    <div class="page-head">
+      <span class="page-eyebrow">All-In Podcast</span>
+      <h1 class="page-title">The besties, every week</h1>
+      <p class="page-desc">Chamath Palihapitiya, Jason Calacanis, David Sacks and David Friedberg on markets, tech and politics. New episodes post Thursday or Friday; summaries are added here and in the weekly MacroVoices email.</p>
+    </div>
+    <div class="ep-list">${rows || '<p>No episodes yet.</p>'}</div>
+  `;
+}
+
+function viewAllinDetail(num) {
+  const ep = ALLIN.find(e => e.episode === num);
+  if (!ep) return `<p>Episode not found.</p>`;
+  const calls = (ep.calls || []).map(c => `<li>${c}</li>`).join('');
+  return `
+    <a class="back-link" href="#/allin">← All All-In episodes</a>
+    <div class="ep-detail-head">
+      <span class="ep-detail-num">E${ep.episode}</span>
+      <h1 class="ep-detail-title">${ep.title}</h1>
+    </div>
+    <div class="ep-detail-meta">${ep.hosts}<span class="sep">·</span>${fmtDate(ep.date)}</div>
+    <div class="card downloads-card">
+      <span class="card-label">Watch &amp; read</span>
+      <ul class="downloads-list">
+        <li><a href="${ep.watchUrl}" target="_blank" rel="noopener"><span class="dl-kind dl-audio">Episode</span>Watch on YouTube <span class="dl-ext">Link ↗</span></a></li>
+        ${ep.transcriptUrl ? `<li><a href="${ep.transcriptUrl}" target="_blank" rel="noopener"><span class="dl-kind dl-transcript">Transcript</span>Full transcript (HappyScribe) <span class="dl-ext">Link ↗</span></a></li>` : ''}
+      </ul>
+    </div>
+    <div class="card">
+      <span class="card-label">Summary</span>
+      ${renderBody('**Bottom line:** ' + ep.bottomLine + '\n\n' + ep.body)}
+    </div>
+    ${calls ? `<div class="card trade-card">
+      <span class="card-label">Market calls &amp; predictions</span>
+      <ul class="calls-list">${calls}</ul>
+    </div>` : ''}
+  `;
+}
+
 // ---------- router ----------
 async function render() {
   await loadData();
@@ -460,6 +514,12 @@ async function render() {
   if ((match = hash.match(/^#\/episode\/(\d+)/))) {
     app.innerHTML = viewEpisodeDetail(parseInt(match[1], 10));
     navLinks.forEach(l => l.classList.remove('active'));
+  } else if ((match = hash.match(/^#\/allin\/(\d+)/))) {
+    app.innerHTML = viewAllinDetail(parseInt(match[1], 10));
+    navLinks.forEach(l => l.classList.toggle('active', l.dataset.route === 'allin'));
+  } else if (hash.startsWith('#/allin')) {
+    app.innerHTML = viewAllinList();
+    navLinks.forEach(l => l.classList.toggle('active', l.dataset.route === 'allin'));
   } else if ((match = hash.match(/^#\/hwgh\/(\d+)/))) {
     app.innerHTML = viewHwghDetail(parseInt(match[1], 10));
     navLinks.forEach(l => l.classList.toggle('active', l.dataset.route === 'hwgh'));
