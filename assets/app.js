@@ -233,9 +233,11 @@ let selectedTicker = null;
 const tradeKey = t => `${t.episode}-${t.ticker}`;
 
 function viewTrades() {
-  selectedTicker = selectedTicker || tradeKey(TRADES[0]);
+  // Newest trades first (same-episode legs keep their order, e.g. SMH then XLE).
+  const byNewest = [...TRADES].sort((a, b) => b.episode - a.episode);
+  selectedTicker = selectedTicker || tradeKey(byNewest[0]);
 
-  const stats = TRADES.map(t => {
+  const stats = byNewest.map(t => {
     const m = tradeMetrics(t);
     return `
     <div class="mini-stat ${tradeKey(t) === selectedTicker ? 'selected' : ''}" data-ticker="${tradeKey(t)}" tabindex="0" role="button">
@@ -246,7 +248,7 @@ function viewTrades() {
   `;
   }).join('');
 
-  const tableRows = TRADES.map(t => {
+  const tableRows = byNewest.map(t => {
     const m = tradeMetrics(t);
     return `
     <tr>
