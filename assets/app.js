@@ -129,7 +129,8 @@ function renderTape() {
 
 // ---------- views ----------
 function viewEpisodeList() {
-  const rows = EPISODES.map(ep => {
+  // Newest episode first.
+  const rows = [...EPISODES].sort((a, b) => b.episode - a.episode).map(ep => {
     const epTrades = tradesForEpisode(ep.episode);
     const chip = epTrades.length
       ? epTrades.map(trade => { const m = tradeMetrics(trade); return `<span class="ep-trade-chip"><span class="tk">${trade.ticker}</span> <span class="${pctClass(m.pct)}" style="color:inherit">${pctStr(m.pct)}</span></span>`; }).join(' ')
