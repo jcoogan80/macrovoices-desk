@@ -6366,10 +6366,15 @@
         "date": "2026-12-10",
         "price": 346.0,
         "label": "Entry"
+      },
+      {
+        "date": "2026-12-11",
+        "price": 340.79,
+        "label": "Daily close"
       }
     ],
     "entryPrice": 346.0,
-    "latestPrice": 346.0,
-    "changePct": 0.0
+    "latestPrice": 340.79,
+    "changePct": -1.51
   }
 ]
