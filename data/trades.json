@@ -6335,5 +6335,41 @@
     "entryPrice": 63.75,
     "latestPrice": 58.82,
     "changePct": -7.73
+  },
+  {
+    "episode": 562,
+    "ticker": "GLD",
+    "name": "SPDR Gold Shares",
+    "dateRec": "2026-12-10",
+    "structure": "Bull call spread: long June 2027 $400 call / short June 2027 $450 call, $7.00 net debit",
+    "direction": "long",
+    "thesis": "Building on Jim Bianco's view that gold has bottomed after a substantial correction: position for a recovery toward this past summer's levels over the next six months with a small, defined capital commitment, since the bottoming process may take time.",
+    "notes": "Max profit $43.00 at >= $450 (just over 6:1), breakeven $407, max loss the $7.00 debit. Only the net debit was quoted, so it's assigned to the long leg (the expiry payoff only depends on the net). Patrick said only 'June 2027'; the site assumes the standard monthly expiration, Thursday Jun 17 '27 (Friday Jun 18 is the observed Juneteenth market holiday).",
+    "expirationDate": "2027-06-17",
+    "netCostBasis": 7.0,
+    "legs": [
+      {
+        "type": "call",
+        "side": "long",
+        "strike": 400,
+        "premium": 7.0
+      },
+      {
+        "type": "call",
+        "side": "short",
+        "strike": 450,
+        "premium": 0.0
+      }
+    ],
+    "checkpoints": [
+      {
+        "date": "2026-12-10",
+        "price": 346.0,
+        "label": "Entry"
+      }
+    ],
+    "entryPrice": 346.0,
+    "latestPrice": 346.0,
+    "changePct": 0.0
   }
 ]
