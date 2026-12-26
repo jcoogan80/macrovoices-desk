@@ -712,11 +712,6 @@
         "label": "Entry"
       },
       {
-        "date": "2026-08-05",
-        "price": 27.63,
-        "label": "Daily close"
-      },
-      {
         "date": "2026-08-06",
         "price": 27.43,
         "label": "Daily close"
@@ -1210,6 +1205,11 @@
         "date": "2026-12-24",
         "price": 25.79,
         "label": "Daily close"
+      },
+      {
+        "date": "2026-12-25",
+        "price": 25.79,
+        "label": "Daily close"
       }
     ],
     "entryPrice": 26.84,
@@ -1239,11 +1239,6 @@
         "date": "2026-06-25",
         "price": 6.48,
         "label": "Entry"
-      },
-      {
-        "date": "2026-08-05",
-        "price": 5.9,
-        "label": "Daily close"
       },
       {
         "date": "2026-08-06",
@@ -1737,6 +1732,11 @@
       },
       {
         "date": "2026-12-24",
+        "price": 5.33,
+        "label": "Daily close"
+      },
+      {
+        "date": "2026-12-25",
         "price": 5.33,
         "label": "Daily close"
       }
@@ -3695,6 +3695,11 @@
         "date": "2026-12-24",
         "price": 28.1,
         "label": "Daily close"
+      },
+      {
+        "date": "2026-12-25",
+        "price": 28.1,
+        "label": "Daily close"
       }
     ],
     "entryPrice": 39.0,
@@ -4095,6 +4100,11 @@
         "date": "2026-12-24",
         "price": 141.83,
         "label": "Daily close"
+      },
+      {
+        "date": "2026-12-25",
+        "price": 141.83,
+        "label": "Daily close"
       }
     ],
     "entryPrice": 224.31,
@@ -4476,6 +4486,11 @@
         "date": "2026-12-24",
         "price": 79.67,
         "label": "Daily close"
+      },
+      {
+        "date": "2026-12-25",
+        "price": 79.67,
+        "label": "Daily close"
       }
     ],
     "entryPrice": 81.27,
@@ -4832,6 +4847,11 @@
         "date": "2026-12-24",
         "price": 136.02,
         "label": "Daily close"
+      },
+      {
+        "date": "2026-12-25",
+        "price": 136.02,
+        "label": "Daily close"
       }
     ],
     "entryPrice": 148.3,
@@ -5155,6 +5175,11 @@
       },
       {
         "date": "2026-12-24",
+        "price": 740.23,
+        "label": "Daily close"
+      },
+      {
+        "date": "2026-12-25",
         "price": 740.23,
         "label": "Daily close"
       }
@@ -5572,6 +5597,11 @@
         "date": "2026-12-24",
         "price": 79.67,
         "label": "Daily close"
+      },
+      {
+        "date": "2026-12-25",
+        "price": 79.67,
+        "label": "Daily close"
       }
     ],
     "entryPrice": 122.0,
@@ -5821,6 +5851,11 @@
         "date": "2026-12-24",
         "price": 311.5,
         "label": "Daily close"
+      },
+      {
+        "date": "2026-12-25",
+        "price": 311.5,
+        "label": "Daily close"
       }
     ],
     "entryPrice": 334.58,
@@ -6050,6 +6085,11 @@
       },
       {
         "date": "2026-12-24",
+        "price": 171.88,
+        "label": "Daily close"
+      },
+      {
+        "date": "2026-12-25",
         "price": 171.88,
         "label": "Daily close"
       }
@@ -6409,6 +6449,11 @@
         "date": "2026-12-24",
         "price": 17.31,
         "label": "Daily close"
+      },
+      {
+        "date": "2026-12-25",
+        "price": 17.31,
+        "label": "Daily close"
       }
     ],
     "entryPrice": 17.85,
@@ -6565,6 +6610,11 @@
         "date": "2026-12-24",
         "price": 32.75,
         "label": "Daily close"
+      },
+      {
+        "date": "2026-12-25",
+        "price": 32.75,
+        "label": "Daily close"
       }
     ],
     "entryPrice": 33.76,
@@ -6710,6 +6760,11 @@
         "date": "2026-12-24",
         "price": 98.87,
         "label": "Daily close"
+      },
+      {
+        "date": "2026-12-25",
+        "price": 98.87,
+        "label": "Daily close"
       }
     ],
     "entryPrice": 100.66,
@@ -6818,6 +6873,11 @@
       },
       {
         "date": "2026-12-24",
+        "price": 448.65,
+        "label": "Daily close"
+      },
+      {
+        "date": "2026-12-25",
         "price": 448.65,
         "label": "Daily close"
       }
@@ -6930,6 +6990,11 @@
         "date": "2026-12-24",
         "price": 62.08,
         "label": "Daily close"
+      },
+      {
+        "date": "2026-12-25",
+        "price": 62.08,
+        "label": "Daily close"
       }
     ],
     "entryPrice": 63.75,
@@ -7014,6 +7079,11 @@
       },
       {
         "date": "2026-12-24",
+        "price": 332.44,
+        "label": "Daily close"
+      },
+      {
+        "date": "2026-12-25",
         "price": 332.44,
         "label": "Daily close"
       }
